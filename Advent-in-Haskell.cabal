@@ -1,0 +1,41 @@
+cabal-version: 3.0
+name: advent-of-code
+version: 0.1.0.0
+build-type: Simple
+
+executable aoc
+    main-is: Main.hs
+    hs-source-dirs:
+        app
+        src
+        years
+
+    default-language: GHC2021
+
+    build-depends:
+        base >= 4.17 && < 5
+      , directory
+      , filepath
+      , optparse-applicative
+      , text
+      , ParserJourney
+      , bytestring
+      , http-client
+      , http-types
+      , http-client-tls
+      , dotenv
+      , tagsoup
+
+    other-modules:
+        AOC.Types
+        AOC.Registry
+        AOC.CLI
+        AOC.Input
+        AOC.Client
+        AOC.Submit
+        Test.Test
+        Y2015.Day1
+        Y2019.Day1
+
+    ghc-options:
+        -Wall

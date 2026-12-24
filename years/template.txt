@@ -1,0 +1,21 @@
+{-# LANGUAGE OverloadedRecordDot #-}
+
+module Y2019.Day1 (solution, tests) where
+
+import           AOC.Types
+
+solution :: Solution
+solution = Solution
+    { part1 = undefined
+    , part2 = undefined
+    }
+
+tests :: Tests
+tests = Tests
+    { testPart1 = do
+        putStrLn "Part 1:"
+        assertEqual "Example 1" "" =<< solution.part1 ""
+    , testPart2 = do
+        putStrLn "Part 2:"
+        assertEqual "Example 1" "" =<< solution.part2 ""
+    }
