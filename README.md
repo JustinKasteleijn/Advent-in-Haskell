@@ -42,3 +42,21 @@ cabal run aoc -- 2015 2 --test -p 2
 - `--test -p 1` runs only the part 1 tests.
 - `--test -p 2` runs only the part 2 tests.
 - Omitting `--part` runs tests for both parts.
+
+## Submission
+
+Submit an answer directly to Advent of Code using `--submit`:
+
+```bash
+cabal run aoc -- 2015 2 --submit -p 1
+cabal run aoc -- 2015 2 --submit -p 2
+```
+
+- `--submit` runs the selected solution and submits its answer.
+- `--part` (or `-p`) specifies which part to submit.
+- Exactly one part must be selected when submitting.
+- Your Advent of Code session cookie must be configured in `.env` as `AOC_SESSION`.
+
+## Input
+
+Puzzle inputs are downloaded automatically on the first run and cached locally in `inputs/`. Subsequent runs use the cached input.
