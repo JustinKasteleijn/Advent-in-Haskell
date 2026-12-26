@@ -30,8 +30,16 @@ calculateTotalFuelRec = sum
 
 solution :: Solution
 solution = Solution
-    { part1 = pure . show . calculateTotalFuel . runIdentity . parseOrError parse
-    , part2 = pure . show . calculateTotalFuelRec . runIdentity . parseOrError parse
+    { part1 = pure
+        . show
+        . calculateTotalFuel
+        . runIdentity
+        . parseOrError parse
+    , part2 = pure
+        . show
+        . calculateTotalFuelRec
+        . runIdentity
+        . parseOrError parse
     }
 
 tests :: Tests
