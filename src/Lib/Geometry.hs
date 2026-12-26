@@ -42,5 +42,5 @@ overlap1D (V2 s e) (V2 s' e')
 overlap2D :: Line -> Line -> Maybe V2
 overlap2D (Line (V2 ax ay) (V2 bx by)) (Line (V2 cx cy) (V2 dx dy)) = do
   V2 x0 _ <- overlap1D (V2 ax bx) (V2 cx dx)
-  V2 y0 _ <- overlap1D (V2 ay by) (V2 cy dy)
+  V2 _ y0 <- overlap1D (V2 ay by) (V2 cy dy)
   pure (V2 x0 y0)
