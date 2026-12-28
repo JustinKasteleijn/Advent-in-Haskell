@@ -37,12 +37,16 @@ executable aoc
         Test.Test
         Lib.Geometry
         Lib.Combinatorics
+        Lib.Graph
 
         Y2015.Day1
 
         Y2019.Day1
         Y2019.Day2
         Y2019.Day3
+        Y2019.Day4
+        Y2019.Day5
+        Y2019.Day6
 
     ghc-options:
         -Wall

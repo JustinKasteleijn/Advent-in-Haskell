@@ -3,6 +3,7 @@
 module Y2019.Day1 (solution, tests) where
 
 import           AOC.Types
+import           Test.Test
 
 solution :: Solution
 solution = Solution
