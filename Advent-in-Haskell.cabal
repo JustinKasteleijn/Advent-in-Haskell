@@ -47,6 +47,8 @@ executable aoc
         Y2019.Day4
         Y2019.Day5
         Y2019.Day6
+        Y2019.Day7
+        Y2019.Day8
 
     ghc-options:
         -Wall

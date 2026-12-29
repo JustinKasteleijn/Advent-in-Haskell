@@ -9,6 +9,8 @@ import qualified Y2019.Day3 as Y2019Day3
 import qualified Y2019.Day4 as Y2019Day4
 import qualified Y2019.Day5 as Y2019Day5
 import qualified Y2019.Day6 as Y2019Day6
+import qualified Y2019.Day7 as Y2019Day7
+import qualified Y2019.Day8 as Y2019Day8
 
 getSolution :: Int -> Int -> Maybe Solution
 getSolution 2015 1 = Just Y2015Day1.solution
@@ -18,6 +20,8 @@ getSolution 2019 3 = Just Y2019Day3.solution
 getSolution 2019 4 = Just Y2019Day4.solution
 getSolution 2019 5 = Just Y2019Day5.solution
 getSolution 2019 6 = Just Y2019Day6.solution
+getSolution 2019 7 = Just Y2019Day7.solution
+getSolution 2019 8 = Just Y2019Day8.solution
 getSolution _    _ = Nothing
 
 getTests :: Int -> Int -> Maybe Tests
@@ -28,4 +32,6 @@ getTests 2019 3 = Just Y2019Day3.tests
 getTests 2019 4 = Just Y2019Day4.tests
 getTests 2019 5 = Just Y2019Day5.tests
 getTests 2019 6 = Just Y2019Day6.tests
+getTests 2019 7 = Just Y2019Day7.tests
+getTests 2019 8 = Just Y2019Day8.tests
 getTests _    _ = Nothing
