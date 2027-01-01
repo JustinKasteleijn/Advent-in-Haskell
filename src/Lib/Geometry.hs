@@ -5,11 +5,25 @@ module Lib.Geometry (
     Line (..),
     lineLength,
     overlap1D,
-    overlap2D
+    overlap2D,
+    Direction(..),
+    directionVector
 ) where
 
 data V2 = V2 { x :: Int, y :: Int }
   deriving (Show, Eq, Ord)
+
+data Direction
+  = R
+  | L
+  | U
+  | D
+
+directionVector :: Direction -> V2
+directionVector R = V2 1 0
+directionVector L = V2 (-1) 0
+directionVector U = V2 0 (-1)
+directionVector D = V2 0 1
 
 instance Semigroup V2 where
   V2 a b <> V2 c d = V2 (a + c) (b + d)

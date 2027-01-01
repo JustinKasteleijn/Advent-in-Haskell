@@ -48,7 +48,8 @@ bfsLevels next src = go (Set.singleton src) [src]
   where
     go :: Set.Set a -> [a] -> [[a]]
     go _ []          = []
-    go seen frontier = let (seen', frontier') = foldl' visit (seen, []) (concatMap next frontier)
+    go seen frontier = let (seen', frontier')
+                              = foldl' visit (seen, []) (concatMap next frontier)
                         in frontier : go seen' frontier'
 
     visit :: (Set.Set a, [a]) -> a -> (Set.Set a, [a])
